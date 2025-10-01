@@ -1,0 +1,40 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    border: 2px solid black;
+    margin: 50px;
+    padding: 50px;
+    box-sizing: border-box;
+    /* transition: background-color 0.5s ease; */
+    /* transition: 5s;
+    transition: 5ms; */
+    transition: all 2s ease;
+    transition-delay: 1s ;
+    transition: margin-top 2s ease-in 1s;
+
+}
+div:hover{
+    background-color: yellow;
+    cursor: pointer;
+    border-radius: 50%;
+    /* border-radius: 50px; */
+    margin-top: 500px;
+    background-color: blueviolet;
+
+}
+/*tranform property*/
+
+div{
+    transform: rotate(45deg) scale(0.5);
+} 
+/* div{
+    transform: translateX(200px ) translateY(100px);
+} */
+/* div{
+    transform: skew(20deg, 10deg);
+}
+ div:hover{
+    transform: rotate(0deg) scale(1);
+}  
+  */

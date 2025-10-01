@@ -1,0 +1,17 @@
+div {
+    width: 500px;
+    height: 500px;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 50px;
+    padding: 50px;
+    box-sizing: border-box;
+    transition: all 2s ease;
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80");
+    background-size: cover;
+}
+ 
+/* Hover effect */
+div:hover {
+    transform: scale(1.1);  /* Zooms in */
+}
